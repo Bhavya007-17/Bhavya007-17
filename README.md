@@ -2,7 +2,7 @@
 
 ### 🤖 Robotics & Mechatronics · Mechanical Engineering @ Virginia Tech
 
-> Building robotic systems that work outside of simulation — from the structures up to the software that controls them.
+> Building toward robots that think and work together.
 
 ---
 
@@ -24,12 +24,13 @@ I learn by building: microcontrollers, robot platforms, control software, and a 
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| 🧠 **[Jarvis — Agentic Orchestrator](https://github.com/Bhavya007-17/jarvis-agentic-orchestrator)** | A local-first agentic orchestrator routing tasks to the best model, running a multi-model planning council and agent graph with MCP tools. | `Python` `Agentic AI` `LLMs` `MCP` |
-| 🏎️ **[ros2-micromouse-sync](https://github.com/Bhavya007-17/ros2-micromouse-sync)** | A ROS 2 micromouse stack that mirrors a flood-fill solver between an mms GUI and Gazebo Harmonic in real-time. | `ROS2` `Gazebo` `Python` `C++` |
-| 🧭 **[LiDAR Autonomous Robot](https://github.com/Bhavya007-17/lidar-autonomous-robot)** | Maps unknown environments with SLAM and plans paths autonomously. | `ROS2` `SLAM` `LiDAR` `C++` |
-| 🗣️ **[Project JARVIS](https://github.com/Bhavya007-17/project-jarvis)** | Voice-controlled assistant designed as a natural-language NLP interface to physical robotic systems. | `Python` `LLMs` `NLP` |
-| 🚁 **[Autonomous Drone](https://github.com/Bhavya007-17/autonomous-drone)** | A UAV platform focused on stable autonomous flight and navigation. | `Drone` `Flight Control` `Embedded` |
-| 🦾 **[Robotic Arm](https://github.com/Bhavya007-17/robotic-arm)** | A voice-controlled robotic manipulator wiring an NLP pipeline to a physical arm for natural-language control. | `Python` `NLP` `ROS2` |
+| 🐝 **HIVE** | CroLabs framework for onboarding heterogeneous robots from their code and coordinating them through a shared world model (in development, team project). | `Multi-Robot Coordination` `World Models` |
+| 🌊 **Amphibious robot** | CroLabs ring-frame robot designed to fly, drive, and swim; structural design, packaging, and laser-cut frame (team project). | `Structural Design` `Packaging` `Laser Cutting` |
+| 🚁 **[Compact quadcopter: CAD + FEA](https://github.com/Bhavya007-17/autonomous-drone)** | Palm-sized ducted quadcopter in Fusion 360 with static frame FEA. | `Fusion 360` `CAD` `FEA` |
+| 🦾 **[Natural-language robotic arm](https://github.com/Bhavya007-17/robotic-arm)** | Speak or type a command; a language agent drives a simulated 7-DOF Franka Panda in MuJoCo. | `Python` `MuJoCo` `LLMs` |
+| 🏎️ **[ROS 2 micromouse](https://github.com/Bhavya007-17/ros2-micromouse-sync)** | Flood-fill planner keeping the mms simulator and a Gazebo robot in sync. | `ROS2` `Gazebo` `Python` `C++` |
+| 🧠 **[Jarvis](https://github.com/Bhavya007-17/jarvis-agentic-orchestrator)** | Local-first agent orchestrator built on OpenJarvis. | `Python` `Agentic AI` `LLMs` `MCP` |
+| 🤖 **[Robot learning with ACT](https://github.com/Bhavya007-17/so101-act-training)** | LeRobot ACT training toolchain on SO-101 data (paused). | `LeRobot` `ACT` `PyTorch` |
 
 ---
 
