@@ -13,7 +13,7 @@ I'm a mechanical engineering student at **Virginia Tech** and **Chief Engineer a
 I learn by building: microcontrollers, robot platforms, control software, and a lot of rapid prototyping.
 
 * 🔭 **Currently leading:** **HIVE** — designing a system to onboard and coordinate heterogeneous ROS2 robot swarms from natural-language directives *(in development)*.
-* ⚝️ **Also building:** a **LiDAR + SLAM** robot, a voice-controlled **robotic arm**, and an **autonomous drone**.
+* ⚝️ **Also building:** a voice-controlled **robotic arm** in MuJoCo and **Drone Tracker**, a compact GPS-follow camera quadcopter.
 * 🌱 **Currently learning:** ROS2 Nav2, advanced SLAM, and modern C++ for real-time control.
 * 💡 **Interested in:** robot autonomy, mechatronics, embedded systems, and AI for the physical world.
 * 🎓 **Education:** B.S. Mechanical Engineering, Virginia Tech.
