@@ -12,8 +12,8 @@ I'm a mechanical engineering student at **Virginia Tech** and **Chief Engineer a
 
 I learn by building: microcontrollers, robot platforms, control software, and a lot of rapid prototyping.
 
-* 🔭 **Currently leading:** **HIVE** — designing a system to onboard and coordinate heterogeneous ROS2 robot swarms from natural-language directives *(in development)*.
-* ⚝️ **Also building:** a voice-controlled **robotic arm** in MuJoCo and **Drone Tracker**, a compact GPS-follow camera quadcopter.
+* 🔭 **Currently leading:** **HIVE** — onboarding and coordinating heterogeneous ROS 2 robots from plain-English missions. Missions run end to end in simulation and on an emulated three-car fleet; the real cars are next.
+* ⚝️ **Also building:** **[Project Nova](https://github.com/Bhavya007-17/Project-Nova)**, a local-first voice layer for Windows 11, and **Drone Tracker**, a compact GPS-follow camera quadcopter.
 * 🌱 **Currently learning:** ROS2 Nav2, advanced SLAM, and modern C++ for real-time control.
 * 💡 **Interested in:** robot autonomy, mechatronics, embedded systems, and AI for the physical world.
 * 🎓 **Education:** B.S. Mechanical Engineering, Virginia Tech.
@@ -24,7 +24,8 @@ I learn by building: microcontrollers, robot platforms, control software, and a 
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| 🐝 **HIVE** | CroLabs framework for onboarding heterogeneous robots from their code and coordinating them through a shared world model (in development, team project). | `Multi-Robot Coordination` `World Models` |
+| 🐝 **[HIVE](https://bhavya007-17.github.io/#/project/hive)** | CroLabs flagship: reads a robot’s code, works out what it can do, and runs a mixed fleet from one mission (team project). Agent core: [hive-agent](https://github.com/Bhavya007-17/hive-agent) · workspace: [hive-system](https://github.com/Bhavya007-17/hive-system). | `ROS 2` `Nav2` `Multi-Robot Coordination` `LLM Planning` |
+| 🎙️ **[Project Nova](https://github.com/Bhavya007-17/Project-Nova)** | Local-first voice control and dictation for Windows 11: on-device speech, a two-tier brain, and a confirm step before anything risky (stage 7 of 11). | `Python` `Local LLMs` `Speech` `PySide6` |
 | 🌊 **Amphibious robot** | CroLabs ring-frame robot designed to fly, drive, and swim; structural design, packaging, and laser-cut frame (team project). | `Structural Design` `Packaging` `Laser Cutting` |
 | 🚁 **[Compact quadcopter: CAD + FEA](https://github.com/Bhavya007-17/autonomous-drone)** | Palm-sized ducted quadcopter in Fusion 360 with static frame FEA. | `Fusion 360` `CAD` `FEA` |
 | 🦾 **[Natural-language robotic arm](https://github.com/Bhavya007-17/robotic-arm)** | Speak or type a command; a language agent drives a simulated 7-DOF Franka Panda in MuJoCo. | `Python` `MuJoCo` `LLMs` |
@@ -94,7 +95,7 @@ I learn by building: microcontrollers, robot platforms, control software, and a 
 ### 💼 Experience
 
 * **Chief Engineer** — CroLabs (VT CRO)
-    * Leading the design of HIVE, an in-development framework for onboarding and coordinating heterogeneous ROS2 robot swarms.
+    * Leading HIVE, a framework for onboarding and coordinating heterogeneous ROS 2 robots; built its ROS 2 stack and the agent layer for a three-car fleet.
 * **Mechanical Engineer** — CroLabs (VT CRO)
     * Co-developed a multi-modal (fly / swim / drive) robot; led structural design and packaging, and co-authored a paper on amphibious robotics.
 * **Technical Consultant** — Prototyping Studio, Virginia Tech Libraries
