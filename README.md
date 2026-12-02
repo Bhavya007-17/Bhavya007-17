@@ -12,7 +12,7 @@ I'm a mechanical engineering student at **Virginia Tech** and **Chief Engineer a
 
 I learn by building: microcontrollers, robot platforms, control software, and a lot of rapid prototyping.
 
-* 🔭 **Currently leading:** **HIVE** — onboarding and coordinating heterogeneous ROS 2 robots from plain-English missions. Missions run end to end in simulation and on an emulated three-car fleet; the real cars are next.
+* 🔭 **Currently leading:** **HIVE** — onboarding and coordinating heterogeneous ROS 2 robots from plain-English missions. Missions run end to end in simulation and on an emulated three-car fleet.
 * ⚝️ **Also building:** **[Project Nova](https://github.com/Bhavya007-17/Project-Nova)**, a local-first voice layer for Windows 11, and **Drone Tracker**, a compact GPS-follow camera quadcopter.
 * 🌱 **Currently learning:** ROS2 Nav2, advanced SLAM, and modern C++ for real-time control.
 * 💡 **Interested in:** robot autonomy, mechatronics, embedded systems, and AI for the physical world.
@@ -25,7 +25,7 @@ I learn by building: microcontrollers, robot platforms, control software, and a 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | 🐝 **[HIVE](https://bhavya007-17.github.io/#/project/hive)** | CroLabs flagship: reads a robot’s code, works out what it can do, and runs a mixed fleet from one mission (team project). Agent core: [hive-agent](https://github.com/Bhavya007-17/hive-agent) · workspace: [hive-system](https://github.com/Bhavya007-17/hive-system). | `ROS 2` `Nav2` `Multi-Robot Coordination` `LLM Planning` |
-| 🎙️ **[Project Nova](https://github.com/Bhavya007-17/Project-Nova)** | Local-first voice control and dictation for Windows 11: on-device speech, a two-tier brain, and a confirm step before anything risky (stage 7 of 11). | `Python` `Local LLMs` `Speech` `PySide6` |
+| 🎙️ **[Project Nova](https://github.com/Bhavya007-17/Project-Nova)** | Local-first voice control and dictation for Windows 11: on-device speech, a two-tier brain, and a confirm step before anything risky. | `Python` `Local LLMs` `Speech` `PySide6` |
 | 🌊 **Amphibious robot** | CroLabs ring-frame robot designed to fly, drive, and swim; structural design, packaging, and laser-cut frame (team project). | `Structural Design` `Packaging` `Laser Cutting` |
 | 🚁 **[Compact quadcopter: CAD + FEA](https://github.com/Bhavya007-17/autonomous-drone)** | Palm-sized ducted quadcopter in Fusion 360 with static frame FEA. | `Fusion 360` `CAD` `FEA` |
 | 🦾 **[Natural-language robotic arm](https://github.com/Bhavya007-17/robotic-arm)** | Speak or type a command; a language agent drives a simulated 7-DOF Franka Panda in MuJoCo. | `Python` `MuJoCo` `LLMs` |
